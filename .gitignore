@@ -1,0 +1,10 @@
+node_modules
+dist
+*.local
+*.tsbuildinfo
+
+# Editor directories and files
+.idea
+.vscode
+.DS_Store
+.claude
